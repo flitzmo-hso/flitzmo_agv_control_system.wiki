@@ -24,11 +24,15 @@ https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 ` qt5-default \ `<br/>
 ` ignition-edifice \ `<br/>
 ` -y` <br/>
+
+python3 -m pip install flask-socketio
+sudo apt-get install python3-colcon*
+
 `python3 -m pip install flask-socketio` <br/>
 `sudo apt-get install python3-colcon*` <br/>
 
 
 ## Clone the repository
 
-
+git clone //Link to the Repository//
 
