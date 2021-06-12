@@ -3,7 +3,7 @@
 ## About:
 This is the git repo of the agv control system. The project has launched in 2020 (Summer semester) as part of the innovation project (University of Applied Sciences Offenburg). 
 
-The project is part of the university project "Flitzmo". Click here for More information
+The project is part of the university project "Flitzmo". Click here for More information about 
 [the Project.](https://leuchtturm.hs-offenburg.de/de/flitzmo/)
 
 
