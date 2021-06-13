@@ -13,7 +13,7 @@ https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
 `sudo apt update` <br/>
 `sudo apt install -y wget` <br/>
-`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list' <br/>
+`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable lsb_release -cs main" > /etc/apt/sources.list.d/gazebo-stable.list' ` <br/>
 `wget https://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -` <br/>
 
 
