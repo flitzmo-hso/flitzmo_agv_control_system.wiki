@@ -34,5 +34,5 @@ sudo apt-get install python3-colcon*
 
 ## Clone the repository
 
-git clone //Link to the Repository//
+git clone https://github.com/flitzmo-hso/flitzmo_agv_control_system.git
 
