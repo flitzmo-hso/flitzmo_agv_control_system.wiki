@@ -1,9 +1,4 @@
 
-
-
-
-
-
 ### Hot to install MySQL Server and Workbench:
 https://dev.to/gsudarshan/how-to-install-mysql-and-workbench-on-ubuntu-20-04-localhost-5828
 → Watch the Version you downloaded and change path!
@@ -28,6 +23,8 @@ testuser 	→ PW: testpw
 sudo mysql → PW: admin
 
 ### How to Create User:
+
+```bash
 CREATE USER 'flitzmoadmin'@'localhost' IDENTIFIED BY 'admin';
 GRANT ALL PRIVILEGES ON *.* TO 'flitzmoadmin'@'localhost';
 FLUSH PRIVILEGES;
@@ -35,17 +32,22 @@ FLUSH PRIVILEGES;
 CREATE USER 'testuser'@'localhost' IDENTIFIED BY 'testpw';
 GRANT ALL PRIVILEGES ON *.* TO 'testuser'@'localhost';
 FLUSH PRIVILEGES;
+```
 
 ### If Setting up new VW:
 1) Create the 5 schemes AGV, ERRORHANDLING, ORDER, STATISTIC, sys (if not already created)
 2) Import the data dump
 
 ### How to Alter User:
+```bash
 ALTER USER 'user-name'@'localhost' IDENTIFIED BY 'NEW_USER_PASSWORD';
 FLUSH PRIVILEGES;
+```
 
 ### How to look for Password Policy settings:
+
+```bash
 SHOW VARIABLES LIKE 'validat%’;
 https://dev.mysql.com/doc/refman/5.6/en/validate-password-options-variables.html
-
+```
 
