@@ -37,6 +37,19 @@ sudo apt-get install python3-colcon*
 
 ## Clone the repository
 
+### creating a folder
 ```bash
+mkdir -p ~/rmf_ws
+```
+
+### Backend
+```bash
+cd ~/rmf_ws
 git clone https://github.com/flitzmo-hso/flitzmo_agv_control_system.git
+```
+
+### Frontend
+```bash
+cd ~/rmf_ws
+git clone https://github.com/flitzmo-hso/Leitsteuerung_Panel.git
 ```
