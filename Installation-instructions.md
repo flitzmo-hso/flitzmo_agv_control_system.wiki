@@ -3,36 +3,40 @@ https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
 ## Install "rosdep"
 
-`sudo apt install python3-rosdep` <br/>
-`sudo rosdep init` <br/>
-`rosdep update` <br/>
+```bash
+sudo apt install python3-rosdep
+sudo rosdep init
+rosdep update
+```
 
 ## Additional Dependencies
 
 **Setup your computer to accept Gazebo packages from packages.osrfoundation.org:**
 
-`sudo apt update` <br/>
-`sudo apt install -y wget` <br/>
-`sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable lsb_release -cs main" > /etc/apt/sources.list.d/gazebo-stable.list' ` <br/>
-`wget https://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -` <br/>
+```bash
+sudo apt update
+sudo apt install -y wget
+sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
+wget https://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+```
+
 
 
 **Install all non-ROS dependencies of RMF packages:**
 
-`sudo apt update && sudo apt install \` <br/>
-` git cmake python3-vcstool curl \ `<br/>
-` qt5-default \ `<br/>
-` ignition-edifice \ `<br/>
-` -y` <br/>
-
+```bash
+sudo apt update && sudo apt install \
+  git cmake python3-vcstool curl \
+  qt5-default \
+  ignition-edifice \
+  -y
 python3 -m pip install flask-socketio
 sudo apt-get install python3-colcon*
-
-`python3 -m pip install flask-socketio` <br/>
-`sudo apt-get install python3-colcon*` <br/>
+```
 
 
 ## Clone the repository
 
+```bash
 git clone https://github.com/flitzmo-hso/flitzmo_agv_control_system.git
-
+```
