@@ -58,3 +58,7 @@ git clone https://github.com/flitzmo-hso/flitzmo_agv_control_system.git
 cd ~/rmf_ws
 git clone https://github.com/flitzmo-hso/Leitsteuerung_Panel.git
 ```
+
+
+
+--------> hier muss noch die Ordnerstruktur rein
