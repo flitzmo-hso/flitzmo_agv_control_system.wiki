@@ -37,6 +37,11 @@ sudo apt-get install python3-colcon*
 
 ## Clone the repository
 
+### install Github
+```bash
+sudo apt install git
+```
+
 ### creating a folder
 ```bash
 mkdir -p ~/rmf_ws
