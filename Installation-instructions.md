@@ -1,7 +1,12 @@
-## ROS 2 Foxy installieren (on Ubuntu 20.04 LTS)
+## Preface
+
+The following steps are designed to fundamentally set up the application. To do this, it is necessary to carry out all steps in the order shown. It is also a good idea to run the code line by line. This is primarily used to creep in errors during the installation process, but in most cases it is not absolutely necessary.
+
+
+### ROS 2 Foxy installieren (on Ubuntu 20.04 LTS)
 https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html
 
-## Install "rosdep"
+### Install "rosdep"
 
 ```bash
 sudo apt install python3-rosdep
@@ -9,7 +14,7 @@ sudo rosdep init
 rosdep update
 ```
 
-## Additional Dependencies
+### Additional Dependencies
 
 **Setup your computer to accept Gazebo packages from packages.osrfoundation.org:**
 
@@ -35,7 +40,7 @@ sudo apt-get install python3-colcon*
 ```
 
 
-## Clone the repository
+### Clone the repository
 
 ### install Github
 ```bash
