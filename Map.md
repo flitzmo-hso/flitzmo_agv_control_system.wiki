@@ -2,18 +2,23 @@
 The tools Traffic Editor, Gazebo and RViz were used for the map displayed within the panel. 
 Gazebo is used to create a 3D model for the simulation of the application, RViz contains the routes of the simulation. RViz shows an overview of all defined routes of the robot. <br/> When submitting an order, the current section to be covered is highlighted in color.  RViz forms the 2D representation of a simulation. <br/>
 
-#### Traffic Editor
-**//Traffic Editor frontend bilder** <br/>
+### Traffic Editor
+![traffic editor front](https://user-images.githubusercontent.com/80650241/123212743-75818380-d4c5-11eb-8581-f8a2b7e70385.png) <br/><br/><br/>
 **launch Traffic Editor from terminal**<br/>
 ```bash
-hier der launch befehl
+source /opt/ros/foxy/setup.bash 
+source ~/colcon_workspace/install/setup.bash 
+traffic-editor
 ```
-_**//Hier kommen noch Projektbilder**_
+
 <br/><br/>
 
 
-#### rViz
-**//rviz frontend bilder** <br/>
+### rViz
+
+![rviz](https://user-images.githubusercontent.com/80650241/123213807-c180f800-d4c6-11eb-88dd-ce01f61a7b1e.png)
+
+<br/><br/><br/>
 **launch rViz from terminal**<br/>
 ```bash
 hier der launch befehl
@@ -22,7 +27,8 @@ _**//Hier kommen noch Projektbilder**_
 <br/><br/>
 
 
-#### Gazebo 
+### Gazebo 
+![gazebo front](https://user-images.githubusercontent.com/80650241/123213345-31db4980-d4c6-11eb-8a40-68d88645193c.png)<br/><br/><br/>
 **launch Gazebo from terminal**<br/>
 ```bash
 hier der launch befehl
