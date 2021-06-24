@@ -4,7 +4,7 @@
 1. [[Project]]<br/>
     * [[Project Architecture]]<br/>
     * [[Database]]<br/>
-    * [[Data Model]]<br/>
+    * [[Database model]]<br/>
     * [[Gateway]]<br/>
     * [[Map]]<br/>
     * [[Panel]]<br/>
