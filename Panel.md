@@ -1,5 +1,6 @@
 The panel is a React based web application with components from the MaterialUI framework. The exchange of data between the browser and the database was realized with the http client axios. REST commands control the data exchange. You can find more information about [axios here.](https://www.npmjs.com/package/axios)
 
+## Abschnitt für Panel Bilder
 
 ## used dependencies
 
