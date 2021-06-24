@@ -6,7 +6,6 @@ _**//Hier kommen noch Projektbilder**_
 ## Map
 The map was created within the RMF Traffic Editor. Here, maps can be loaded within the Traffic Editor and important orientation points can be defined on the map (e.g. walls, doors, charging points, parking points, uni / bidirectional routes).<br/>
 The map can then be converted into components from RViz and Gazebo using the "building_map_generator" functionality from RMF.<br/>
-More information about simulations within RMF and the use of the Traffic Editor can be found in the RMF documentation.<br/>
+More information about simulations within RMF and the use of the Traffic Editor can be found in the [RMF documentation.](https://osrf.github.io/ros2multirobotbook/traffic-editor.html)<br/>
 _**//Hier kommen noch Projektbilder**_
 
-[RMF Dokumentation](https://osrf.github.io/ros2multirobotbook/traffic-editor.html)
