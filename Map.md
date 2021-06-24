@@ -1,7 +1,13 @@
 ## Tools
 The tools Traffic Editor, Gazebo and RViz were used for the map displayed within the panel. 
 Gazebo is used to create a 3D model for the simulation of the application, RViz contains the routes of the simulation. RViz shows an overview of all defined routes of the robot. <br/> When submitting an order, the current section to be covered is highlighted in color.  RViz forms the 2D representation of a simulation. <br/>
+
+#### rViz Map
 _**//Hier kommen noch Projektbilder**_
+
+#### Gazebo Map
+_**//Hier kommen noch Projektbilder**_
+
 <br/><br/><br/>
 ## Map
 The map was created within the RMF Traffic Editor. Here, maps can be loaded within the Traffic Editor and important orientation points can be defined on the map (e.g. walls, doors, charging points, parking points, uni / bidirectional routes).<br/>
