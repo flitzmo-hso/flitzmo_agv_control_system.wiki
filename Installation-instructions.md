@@ -54,22 +54,56 @@ sudo apt install git
 
 ### creating a folder
 ```bash
-mkdir -p ~/rmf_ws
+mkdir -p ~/Flitzmo_Leitsteuerung
 ```
 
 ### Backend
 ```bash
-cd ~/rmf_ws
+cd ~/Flitzmo_Leitsteuerung
 git clone https://github.com/flitzmo-hso/flitzmo_agv_control_system.git
 ```
 
 ### Frontend
 ```bash
-cd ~/rmf_ws
+cd ~/Flitzmo_Leitsteuerung
 git clone https://github.com/flitzmo-hso/Leitsteuerung_Panel.git
 ```
 
 ### Folder structure
 
+A certain folder structure is required to start the application in order to be able to execute the scripts.
+To do this, the scripts included in the repository (startAll.sh, ...) must be placed in the "Flitzmo_Leitsteuerung" folder that has just been created. The folder structure should then look like this:
 
---------> hier muss noch die Ordnerstruktur rein
+> **Flitzmo_Leitsteuerung** <br/>
+> **-- flitzmo_agv_control_system**<br/>
+> -------> startAll.sh <br/>
+> -------> startAPI.sh <br/>
+> -------> startPanel.sh <br/>
+> **-- Leitsteuerung_Panel** <br/>
+
+#### different possibilities to start the application in whole or in part
+
+startAll.sh : starts the application with all background activities <br/>
+startApi.sh : calls Gazebo, ROS, flask server and database collections <br/>
+startPanel.sh : calls the React Panel and sets the session ID </br>
+
+#### Run the scripts
+- open a terminal <br/>
+- Navigate to the "Flitzmo_Leisteuerung" Folder. <br/>
+- Then execute the following command:
+
+```bash
+bash startAll.sh
+```
+
+Now all the dependencies required by the system are started and the panel can be called up under localhost.
+
+
+### Troubleshooting:
+
+If you want to execute a ros2 command and the command is not found, it may be necessary to initialize it first. To do this, enter the following commands in a terminal:
+
+```bash
+source /opt/ros/foxy/setup.bash 
+source ~/rmf_ws/install/setup.bash 
+```
