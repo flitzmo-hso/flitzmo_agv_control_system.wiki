@@ -5,7 +5,7 @@ The panel is a React based web application with components from the MaterialUI f
 ## used dependencies
 
 ### Node.js
-[NodeJs Documantation](https://nodejs.org/de/download/)
+[NodeJs Documentation](https://nodejs.org/de/download/)
 
 This installation is required in order to be able to use the NPM package manager in the subsequent installation process.
 After the installation the NodeJS Package Manager can be used (npm). The following commands can be installed within a terminal.
