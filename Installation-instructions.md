@@ -69,6 +69,7 @@ cd ~/rmf_ws
 git clone https://github.com/flitzmo-hso/Leitsteuerung_Panel.git
 ```
 
+### Folder structure
 
 
 --------> hier muss noch die Ordnerstruktur rein
