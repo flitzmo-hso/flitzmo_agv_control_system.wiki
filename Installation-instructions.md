@@ -1,6 +1,11 @@
 ## Preface
 
 The following steps are designed to fundamentally set up the application. To do this, it is necessary to carry out all steps in the order shown. It is also a good idea to run the code line by line. This is primarily used to creep in errors during the installation process, but in most cases it is not absolutely necessary.
+<br/>
+> Note: Make sure in advance that the correct Ubuntu version has been selected on the installation page. The system was developed and tested under  the "foxy" version. <br/><br/>
+> ![grafik](https://user-images.githubusercontent.com/80692622/123375955-f4d88b00-d589-11eb-9b78-188402a478cd.png)
+
+<br/><br/>
 
 
 ### ROS 2 Foxy installieren (on Ubuntu 20.04 LTS)
